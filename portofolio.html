@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelArt Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ================= HEADER ================ */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #f9fff7;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: 600;
+    }
+
+    .logo span { color: #4d65ff; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav li {
+      list-style: none;
+    }
+
+    nav button {
+      background: linear-gradient(rgb(31, 113, 255), rgb(137, 137, 137));
+      padding: 10px 20px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-size: 1rem;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* ================= HERO ================ */
+    .hero {
+      background: linear-gradient(to right, #b0b0b0, #335fd8);
+      color: #ffffff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h1 { font-size: 2.7em; margin-bottom: 10px; }
+    .hero p { margin-bottom: 25px; font-size: 1.2em; }
+
+    .btn {
+      background: #fff;
+      color: #4d8bff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #4d50ff;
+      color: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* ================= VISI MISI ================ */
+    .vision-mission {
+      padding: 80px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+      gap: 25px;
+    }
+
+    .vision-mission .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .vision-mission .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .vision-mission h3 {
+      color: #624dff;
+      margin-bottom: 15px;
+      font-size: 1.4em;
+    }
+
+    .vision-mission ul {
+      padding-left: 20px;
+    }
+
+    /* ================= PRODUK ================ */
+    .products {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .products h3 {
+      font-size: 2em;
+      margin-bottom: 40px;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .product-card h4 {
+      color: #684dff;
+      margin: 15px;
+      font-size: 1.2em;
+    }
+
+    .product-card p {
+      margin: 0 15px 20px;
+      color: #555;
+      font-size: 0.95em;
+    }
+
+    /* ================= PORTFOLIO ================ */
+    .portfolio {
+      padding: 80px 10%;
+      text-align: center;
+      background: #fff;
+    }
+
+    .portfolio h2 { font-size: 2em; margin-bottom: 40px; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .gallery .card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: all 0.4s;
+    }
+
+    .gallery .card img {
+      width: 100%;
+      transition: transform 0.5s;
+    }
+
+    .gallery .card:hover img {
+      transform: scale(1.1);
+    }
+
+    .gallery .card p {
+      padding: 15px;
+      font-weight: 500;
+      color: #444;
+    }
+
+    /* ================= FOOTER ================ */
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">✨😜Pixel<span>Art</span> Studio</div>
+    <nav>
+      <ul>
+        <li><button><a href="index.html">Home</a></button></li>
+        <li><button><a href="about.html">About</a></button></li>
+        <li><button><a href="pengenalan-tim.html">Anggota</a></button></li>
+        <li><button><a href="portofolio.html">Portofolio</a></button></li>
+        <li><button><a href="contact.html">Kontak</a></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Kreativitas Bertemu Profesionalitas</h1>
+    <p>Kami menciptakan desain yang berbicara, memukau, dan membangun citra brand Anda.</p>
+    <a href="#portfolio" class="btn">Lihat Portofolio</a>
+  </section>
+
+  <section class="vision-mission">
+    <div class="card">
+      <h3>Visi</h3>
+      <p>Menjadi agensi desain grafis terkemuka di Asia Tenggara dengan fokus pada inovasi dan kualitas.</p>
+    </div>
+    <div class="card">
+      <h3>Misi</h3>
+      <ul>
+        <li>Menciptakan desain visual yang menarik dan relevan.</li>
+        <li>Mengedepankan orisinalitas dalam setiap proyek.</li>
+        <li>Membangun hubungan jangka panjang dengan klien.</li>
+        <li>Terus berinovasi mengikuti tren terbaru.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="products">
+    <h3>Produk & Layanan Kami</h3>
+    <div class="product-list">
+      <div class="product-card">
+        <img src="download (7).jpg" alt="Branding & Logo">
+        <h4>Branding & Logo</h4>
+        <p>Membangun identitas visual profesional yang kuat dan mudah dikenali.</p>
+      </div>
+
+      <div class="product-card">
+        <img src="Premium chips packaging design.jpg" alt="Desain Kemasan">
+        <h4>Desain Kemasan Produk</h4>
+        <p>Kemasan menarik untuk meningkatkan daya jual dan nilai estetika produk.</p>
+      </div>
+
+      <div class="product-card">
+        <img src="Social Media.jpg" alt="Desain Media Sosial">
+        <h4>Desain Media Sosial</h4>
+        <p>Konsistensi visual di berbagai platform digital untuk meningkatkan engagement.</p>
+      </div>
+
+      <div class="product-card">
+        <img src="rpl.jpg" alt="Desain Website">
+        <h4>Desain Website & UI/UX</h4>
+        <p>Tampilan modern, responsif, dan nyaman digunakan bagi pengunjung.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+    <h2>Galeri Portofolio</h2>
+    <div class="gallery">
+      <div class="card"><img src="Nasa.jpg" alt="Project 1"><p>Logo Design — Brand Identity</p></div>
+      <div class="card"><img src="Chips.jpg" alt="Project 2"><p>Product Packaging — Modern Look</p></div>
+      <div class="card"><img src="Kanigiri Restaurant Website Design.jpg" alt="Project 3"><p>Website Redesign — Minimalist Concept</p></div>
+      <div class="card"><img src="social-media.jpg" alt="Project 4"><p>Social Media Visuals</p></div>
+      <div class="card"><img src="ilustration.jpg" alt="Project 5"><p>Illustration Artwork — Concept Art</p></div>
+      <div class="card"><img src="motion-grapics.jpg" alt="Project 6"><p>Motion Graphic</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 PixelArt Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

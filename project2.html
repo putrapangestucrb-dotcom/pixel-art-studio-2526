@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KinclongWash - Cuci Motor Profesional</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #00AEEF;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #FFD700;
+    }
+
+    section {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600267175160-b682d6af8c4b') center/cover;
+      color: white;
+      padding: 120px 20px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+    }
+
+    .btn {
+      background: #FFD700;
+      color: #333;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffca00;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+      width: 80%;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #00AEEF;
+      color: white;
+    }
+
+    footer {
+      background-color: #00AEEF;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>KinclongWash</h2>
+    <nav>
+      <a href="#profil">Profil</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#harga">Harga</a>
+      <a href="#testimoni">Testimoni</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Bersihkan Motor Anda, Kinclong Seperti Baru!</h1>
+    <button class="btn">Coba Sekarang</button>
+  </section>
+
+  <section id="profil">
+    <h2>Tentang KinclongWash</h2>
+    <p>KinclongWash adalah layanan cuci motor profesional yang mengutamakan kebersihan dan kepuasan pelanggan. Kami hadir dengan teknologi modern dan tim berpengalaman untuk membuat motor Anda selalu tampak seperti baru.</p>
+  </section>
+
+  <section id="layanan">
+    <h2>Layanan Kami</h2>
+    <div class="card-container">
+      <div class="card"><h3>Cuci Cepat</h3><p>Pembersihan cepat dan efisien untuk motor harian Anda.</p></div>
+      <div class="card"><h3>Cuci Lengkap</h3><p>Termasuk cuci mesin dan semir ban agar tampak maksimal.</p></div>
+      <div class="card"><h3>Poles Body</h3><p>Memberi kilau ekstra pada cat motor Anda.</p></div>
+    </div>
+  </section>
+
+  <section id="harga">
+    <h2>Daftar Harga</h2>
+    <table>
+      <tr><th>Paket</th><th>Deskripsi</th><th>Harga</th></tr>
+      <tr><td>Cuci Biasa</td><td>Cuci body + semir ban</td><td>Rp 20.000</td></tr>
+      <tr><td>Cuci Lengkap</td><td>Cuci mesin + poles body</td><td>Rp 35.000</td></tr>
+      <tr><td>Poles Premium</td><td>Poles cat dengan pelindung UV</td><td>Rp 50.000</td></tr>
+    </table>
+  </section>
+
+  <section id="testimoni">
+    <h2>Testimoni Pelanggan</h2>
+    <div class="card-container">
+      <div class="card"><p>“Motor saya jadi kinclong banget! Pelayanannya cepat dan ramah.”</p><strong>- Andi, Jakarta</strong></div>
+      <div class="card"><p>“Harga terjangkau, hasil maksimal. Rekomendasi banget!”</p><strong>- Rina, Bekasi</strong></div>
+      <div class="card"><p>“Sudah langganan tiap minggu, puas terus.”</p><strong>- Dimas, Depok</strong></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 KinclongWash | Cuci Motor Profesional</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tim Kami</title>
+  <style>
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      font-weight: 500;
+      position: relative;
+      padding: 20px;
+      justify-content: center;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: #5c6aff;
+      transition: width 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    * {
+      margin: 0 auto;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #333;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      color: #111;
+      text-align: center;
+      background: linear-gradient(to right, #9f9f9f, #2f49ca);
+      color: #fff;
+      width: 100%;
+      border-radius: 30px;
+      padding: 100px 20px;
+     
+      
+    }
+
+    .team-container {
+      display: flex;
+      justify-content: center;
+      background: linear-gradient(to right, #a8a8a8, #5177e1);
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      border-radius: 20px;
+      align-items: stretch;
+      gap: 30px;
+      flex-wrap: wrap;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .team-member {
+      background: #f9f9f9;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 230px;
+    }
+
+    .team-member:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .team-member img {
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      transition: transform 0.4s ease;
+    }
+
+    .team-member:hover img {
+      transform: scale(1.1);
+    }
+
+    .member-name {
+      font-size: 1.3em;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    .member-role {
+      color: #007bff;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .member-desc {
+      color: #555;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    @media (max-width: 700px) {
+      .team-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .team-member {
+        width: 80%;
+      }
+    }
+
+    li button{
+          background: linear-gradient(rgb(31, 113, 255),rgb(188, 175, 175));
+          padding: 10px;
+          border-radius: 30px;
+          margin-bottom: 50px;
+        }
+
+        a{
+          text-decoration: none;
+          color: rgb(0, 0, 0);
+          font-family: 'Times New Roman', Times, serif;
+          font-size: larger;
+        }
+        
+  </style>
+</head>
+<body>
+  <h1>✨Kenali Tim Kami 👀</h1>
+
+  <header>
+    <nav>
+      <ul>
+        <li><button type="submit"><a href="index.html">Home</a></button></li>
+        <li><button type="submit"><a href="about.html">About</a></button></li>
+        <li><button type="submit"><a href="pengenalan-tim.html">Anggota</a></button></li>
+        <li><button type="submit"><a href="portofolio.html">Portofolio</a></button></li>
+        <li><button type="submit"><a href="contact.html">Kontak</a></button></li>
+       
+      </ul>
+    </nav>
+  </header>
+
+  <div class="team-container">
+    <div class="team-member">
+      <img src="Screenshot 2025-10-15 211219.png" alt="Ahnaf">
+      <div class="member-name">Ahnaf</div>
+      <div class="member-role">Creative Director</div>
+      <div class="member-desc">Ahnaf memimpin tim desain dengan visi kreatif dan pengalaman 8 tahun di dunia branding dan visual design.</div>
+    </div>
+
+    <div class="team-member">
+      <img src="WhatsApp Image 2025-10-15 at 21.01.58_84bbc432.jpg" alt="Fathir">
+      <div class="member-name">Fathir</div>
+      <div class="member-role">Lead Developer</div>
+      <div class="member-desc">Fathir mengembangkan website dengan performa tinggi dan tampilan yang memikat untuk semua klien kami.</div>
+    </div>
+
+    <div class="team-member">
+      <img src="Subscribe Channel Bapak_ Cak Narto Kumis_.jpg" alt="Cak-Narto-Kumis">
+      <div class="member-name">Cak Narto</div>
+      <div class="member-role">Content Strategist</div>
+      <div class="member-desc">Cak Narto memastikan setiap pesan tersampaikan dengan gaya yang tepat dan menarik perhatian audiens.</div>
+    </div>
+
+    <div class="team-member">
+      <img src="download.jpg" alt="Akira P">
+      <div class="member-name">Bayu</div>
+      <div class="member-role">Motion Designer</div>
+      <div class="member-desc">Bayu menciptakan animasi yang menghidupkan setiap proyek dengan sentuhan artistik dan modern.</div>
+    </div>
+  </div>
+
+  <footer>© 2025 PixelArt Studio — Tim Kreatif Kami</footer>
+</body>
+</html>
